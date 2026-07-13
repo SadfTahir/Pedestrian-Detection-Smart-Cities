@@ -17,7 +17,7 @@
 ## 🖼️ Project Poster
 
 <div align="center">
-  <img src="./poster.svg" alt="Pedestrian Detection in Smart Cities — Project Poster" width="650"/>
+  <img src="./poster.png" alt="Pedestrian Detection in Smart Cities — Project Poster" width="550"/>
 </div>
 
 ---
@@ -73,7 +73,7 @@ The goal is to evaluate the **accuracy vs. speed/size trade-off** between a ligh
 ```text
 Pedestrian-Detection-Smart-Cities/
 ├── ComputerVision_Project_-_Colab.pdf   # Full notebook export (code + outputs)
-├── poster.svg                           # Project poster
+├── poster.png                            # Project poster
 └── README.md
 ```
 
